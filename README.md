@@ -42,16 +42,21 @@ All the supported releases are here:
 
 | Release | x86_64 |
 |---------|---------|
+| 15.2 | ✅ (rsync,scp,sshfs,nfs,tar) |
 | 15.1 | ✅ (rsync,scp,sshfs,nfs,tar) |
 
 amd64 only: HyprBSD builds no other architecture, and it publishes one
 installer ISO per release rather than a VM image, so this builder takes the
 ISO path.
 
-Release `15.1` is HyprBSD 15.1 (FreeBSD 15.1-RELEASE with the Hyprland
-desktop), built from upstream's final ISO, `hyprbsd-15.1-RELEASE.iso`. Up to
-v2.0.2 the image came from the release candidate `hyprbsd-15.1-rc3.iso`; the
-release name was already `15.1` then and did not change.
+Release `15.2` is HyprBSD 15.2-RELEASE (FreeBSD 15.2 with the Hyprland
+desktop), built from upstream's `hyprbsd-15.2-RELEASE.iso`.
+
+Release `15.1` is no longer built: upstream links only the current
+release's ISO and removed `hyprbsd-15.1-RELEASE.iso` when 15.2 came out.
+Its last image is the one published with builder v2.0.3, built from that
+final ISO (up to v2.0.2 it came from the release candidate
+`hyprbsd-15.1-rc3.iso` under the same release name).
 
 The installed system boots through UEFI only (HyprBSD's installer writes an
 EFI system partition and no BIOS boot code), so anyvm starts it with OVMF.
@@ -250,7 +255,7 @@ The VM is using all the cpu cores of the host by default, you can use `cpu` opti
 
 ## 5. Select release
 
-It uses [the HyprBSD 15.1](conf/default.release.conf) by default, you can use `release` option to use another version of HyprBSD:
+It uses [the HyprBSD 15.2](conf/default.release.conf) by default, you can use `release` option to use another version of HyprBSD:
 
 ```yaml
 ...
