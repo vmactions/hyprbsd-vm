@@ -16,6 +16,10 @@
             arch: loongarch64
           - release: "15.1"
             arch: armv7
+          - release: "15.1"
+            arch: powerpc
+          - release: "15.1"
+            arch: alpha
           - release: "15.2"
             arch: aarch64
           - release: "15.2"
@@ -34,3 +38,7 @@
             arch: loongarch64
           - release: "15.2"
             arch: armv7
+          - release: "15.2"
+            arch: powerpc
+          - release: "15.2"
+            arch: alpha
